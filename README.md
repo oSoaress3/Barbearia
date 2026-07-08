@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Barbearia do Kenin
 
-## Getting Started
+Uma barbearia moderna e profissional especializada em cortes masculinos e cuidados com barba.
 
-First, run the development server:
+## 📁 Estrutura do Projeto
+
+```
+barbearia-nh/
+├── app/
+│   ├── layout.js              # Layout principal
+│   ├── page.js                # Página inicial
+│   ├── globals.css            # Estilos globais
+│   ├── cortes/
+│   │   └── page.jsx           # Página de cortes
+│   ├── sobre/
+│   │   └── page.jsx           # Página sobre
+│   └── api/                   # Rotas de API (futuro)
+├── components/
+│   ├── ui/
+│   │   └── Button.jsx         # Componente de botão
+│   └── layout/
+│       └── Navbar.jsx         # Componente de navegação
+├── constants/
+│   └── cuts.js                # Dados de cortes
+├── public/                    # Arquivos estáticos
+└── package.json
+```
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Next.js 16.1.1** - Framework React
+- **React 19.2.3** - Biblioteca UI
+- **Tailwind CSS 4** - Estilização
+- **PostCSS 4** - Processamento CSS
+
+## 🚀 Como Usar
+
+### Instalação
+
+```bash
+npm install
+```
+
+### Desenvolvimento
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse `http://localhost:3000`
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 📄 Páginas
 
-To learn more about Next.js, take a look at the following resources:
+- `/` - Página inicial
+- `/cortes` - Galeria de cortes
+- `/sobre` - Sobre a barbearia
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ✨ Melhorias Implementadas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- ✅ Reorganização de pastas de componentes (ui, layout)
+- ✅ Renomeação de componentes (Botaoo → Button)
+- ✅ Refatoração de código com padrões consistentes
+- ✅ Criação de página "Sobre" completa
+- ✅ Melhor responsividade mobile
+- ✅ Estilos coerentes e profissionais
+- ✅ Uso de constantes para dados reutilizáveis
+- ✅ Metadados SEO otimizados
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Desenvolvido com ❤️ para Barbearia do Kenin**
